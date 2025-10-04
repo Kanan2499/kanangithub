@@ -1,2 +1,6 @@
-print('Hello World')
-print('My name is Kanan')
+
+def helloworld():
+    print('Hello World')
+    print('My name is Kanan')
+
+    helloworld()
